@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Шахов Павел — консультант по путешествиям</title>
+<meta name="description" content="Шахов Павел — консультант по путешествиям по России, Таиланду, Китаю, Узбекистану и другим странам. Помогу подобрать путешествие, в том числе по местам, где бывал сам.">
+<meta name="keywords" content="путешествия, туры, Россия, Таиланд, Китай, Узбекистан, Слетать.ру, подбор тура, консультант по путешествиям">
+<meta name="build" content="7f3a91c2">
+<style>
+  :root {
+    --bg: #f6f4ef;
+    --paper: #ffffff;
+    --ink: #2b2b2b;
+    --muted: #6b6b6b;
+    --accent: #1f6f5c;
+    --accent-soft: #e7f1ed;
+    --line: #e3dfd6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 40px 20px 80px; }
+  header {
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    padding: 48px 20px 40px;
+    text-align: center;
+  }
+  header .wrap { padding: 0; }
+  h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: 0.2px; }
+  .role { color: var(--muted); font-size: 16px; margin: 0; }
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 26px 28px;
+    margin: 26px 0;
+  }
+  h2 { font-size: 20px; margin: 0 0 12px; }
+  h3 { font-size: 16px; margin: 0 0 6px; }
+  .lead { font-size: 17px; color: var(--ink); }
+  .lead strong { color: var(--accent); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .item { background: var(--accent-soft); border-radius: 10px; padding: 16px 18px; }
+  .item .where { font-weight: 600; }
+  .item .note { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  form { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+  input[type="email"] {
+    flex: 1 1 260px;
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+  }
+  button {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 15px;
+    font-family: inherit;
+    cursor: pointer;
+  }
+  button:hover { filter: brightness(1.06); }
+  .contact-list { list-style: none; margin: 0; padding: 0; }
+  .contact-list li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .contact-list a { color: var(--accent); text-decoration: none; word-break: break-all; }
+  .contact-list a:hover { text-decoration: underline; }
+  footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 44px; }
+  @media (max-width: 520px) {
+    h1 { font-size: 24px; }
+    .card { padding: 20px 18px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Шахов Павел</h1>
+    <p class="role">Консультант по путешествиям — Россия, Таиланд, Китай, Узбекистан и другие страны</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="card">
+    <h2>Помогу подобрать путешествие</h2>
+    <p class="lead">
+      Я консультант по путешествиям по России, в Таиланд, Китай, Узбекистан —
+      по местам, где я сам бывал с помощью <strong>Слетать.ру</strong>.
+      Помогу найти путешествие и в другую страну.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Куда подбираем</h2>
+    <div class="grid">
+      <div class="item"><div class="where">Россия</div><div class="note">Свои маршруты, проверенные лично</div></div>
+      <div class="item"><div class="where">Таиланд</div><div class="note">Пляжный отдых, острова, сезонные рейсы</div></div>
+      <div class="item"><div class="where">Китай</div><div class="note">Города и природа, сезонные рейсы</div></div>
+      <div class="item"><div class="where">Узбекистан</div><div class="note">Самарканд, Бухара, Хива — по личным поездкам</div></div>
+      <div class="item"><div class="where">Другие страны</div><div class="note">Подбор по запросу, не только из списка</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Срочные путёвки и подбор по e-mail</h2>
+    <p class="lead">Напишите адрес — пришлю свежие предложения и подберу вариант под ваши даты и бюджет.</p>
+    <form action="mailto:shakhov-sletat@bk.ru" method="post" enctype="text/plain">
+      <input type="email" name="email" placeholder="Ваш электронный адрес" required>
+      <button type="submit">Подписаться</button>
+    </form>
+  </div>
+
+  <div class="card">
+    <h2>Индивидуальный план отдыха</h2>
+    <p class="lead">
+      Готов к путешествию или просто спросить — напишите мне.
+      Расскажите, куда хотите и когда, — соберу план под вас.
+    </p>
+    <ul class="contact-list">
+      <li>Электронная почта: <a href="mailto:shakhov-sletat@bk.ru">shakhov-sletat@bk.ru</a></li>
+      <li>MAX: <a href="https://max.ru/channel_shakhovpavel_travel">max.ru/channel_shakhovpavel_travel</a></li>
+      <li>ВКонтакте: <a href="https://vk.ru/pavelshakhov_travel">vk.ru/pavelshakhov_travel</a></li>
+    </ul>
+  </div>
+
+  <footer>Шахов Павел · консультант по путешествиям · подбор по России и за рубежом</footer>
+
+</div>
+
+</body>
+</html>
