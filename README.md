@@ -1,5 +1,3 @@
-  }
-</style>
 </head>
 <body>
 
@@ -53,9 +51,11 @@
       </a>
       <a class="btn alt" href="https://max.ru/channel_shakhovpavel_travel">
         <span>MAX</span><span class="label">канал о путешествиях</span>
+     
       </a>
       <a class="btn alt" href="https://vk.ru/pavelshakhov_travel">
         <span>ВКонтакте</span><span class="label">pavelshakhov_travel</span>
+     
       </a>
     </div>
     <p class="contact-note">Откроется почта, MAX или ВКонтакте — в один клик.</p>
