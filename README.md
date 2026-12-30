@@ -1,8 +1,3 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Шахов Павел — консультант по путешествиям</title>
 <meta name="description" content="Шахов Павел — консультант по путешествиям по России, Таиланду, Китаю, Узбекистану и другим странам. Помогу подобрать путешествие, в том числе по местам, где бывал сам.">
 <meta name="keywords" content="путешествия, туры, Россия, Таиланд, Китай, Узбекистан, Слетать.ру, подбор тура, консультант по путешествиям">
