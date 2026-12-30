@@ -151,11 +151,11 @@
       Расскажите, куда хотите и когда, — соберу план под вас.
     </p>
     <div class="contact-actions">
-      <a class="btn" href="mailto:shakhov-sletat@bk.ru">
-        <span>Письмо</span><span class="label">shakhov-sletat@bk.ru</span>
-      </a>
       <a class="btn alt" href="https://max.ru/channel_shakhovpavel_travel">
         <span>MAX</span><span class="label">канал о путешествиях</span>
+      </a>
+      <a class="btn" href="mailto:shakhov-sletat@bk.ru">
+        <span>Письмо</span><span class="label">shakhov-sletat@bk.ru</span>
       </a>
       <a class="btn alt" href="https://vk.ru/pavelshakhov_travel">
         <span>ВКонтакте</span><span class="label">pavelshakhov_travel</span>
