@@ -6,7 +6,7 @@
 <title>Шахов Павел — консультант по путешествиям</title>
 <meta name="description" content="Шахов Павел — консультант по путешествиям по России, Таиланду, Китаю, Узбекистану и другим странам. Помогу подобрать путешествие, в том числе по местам, где бывал сам.">
 <meta name="keywords" content="путешествия, туры, Россия, Таиланд, Китай, Узбекистан, Слетать.ру, подбор тура, консультант по путешествиям">
-<meta name="build" content="7f3a91c2">
+<meta name="build" content="8c41d2e7">
 <style>
   :root {
     --bg: #f4f8fb;
@@ -14,10 +14,10 @@
     --ink: #1d2b36;
     --muted: #5b6b78;
     --accent: #1f6f5c;
-    --accent-soft: #e3eff5;
-    --line: #d7e2ea;
     --blue: #1c4f8a;
+    --blue-deep: #163d6b;
     --blue-soft: #e4edf6;
+    --line: #d7e2ea;
   }
   * { box-sizing: border-box; }
   body {
@@ -31,15 +31,12 @@
   header {
     background: var(--blue);
     color: #fff;
-    border-bottom: 1px solid var(--line);
     padding: 48px 20px 40px;
     text-align: center;
   }
   header .wrap { padding: 0; }
-  header h1 { color: #fff; }
-  header .role { color: #d7e2f0; }
-  h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: 0.2px; }
-  .role { color: var(--muted); font-size: 16px; margin: 0; }
+  header h1 { color: #fff; font-size: 30px; margin: 0 0 8px; letter-spacing: 0.2px; }
+  header .role { color: #d7e2f0; font-size: 16px; margin: 0; }
   .card {
     background: var(--paper);
     border: 1px solid var(--line);
@@ -47,9 +44,8 @@
     padding: 26px 28px;
     margin: 26px 0;
   }
-  h2 { font-size: 20px; margin: 0 0 12px; }
-  h3 { font-size: 16px; margin: 0 0 6px; }
-  .lead { font-size: 17px; color: var(--ink); }
+  h2 { font-size: 20px; margin: 0 0 12px; color: var(--blue-deep); }
+  .lead { font-size: 17px; }
   .lead strong { color: var(--accent); }
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
   .item { background: var(--blue-soft); border-radius: 10px; padding: 16px 18px; }
@@ -64,47 +60,41 @@
     font-size: 15px;
     font-family: inherit;
   }
-  button {
-    background: var(--accent);
+  button, .btn {
+    background: var(--blue);
     color: #fff;
     border: none;
-    border-radius: 8px;
-    padding: 12px 20px;
+    border-radius: 10px;
+    padding: 13px 22px;
     font-size: 15px;
     font-family: inherit;
+    font-weight: 600;
+    text-align: center;
     cursor: pointer;
+    transition: filter 0.15s ease, box-shadow 0.15s ease;
   }
-  button:hover { filter: brightness(1.06); }
-  .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
-  .btn {
+  button:hover, .btn:hover { filter: brightness(1.07); box-shadow: 0 4px 14px rgba(28, 79, 138, 0.35); }
+  .btn:focus-visible { outline: 3px solid var(--blue-deep); outline-offset: 2px; }
+  .btn.alt {
+    background: var(--paper);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    box-shadow: none;
+    text-decoration: none;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
     min-width: 200px;
-    padding: 13px 22px;
-    background: var(--blue);
-    color: #fff;
-    border: none;
-    border-radius: 10px;
-    font-size: 15px;
-    font-family: inherit;
-    font-weight: 600;
-    text-decoration: none;
-    text-align: center;
-    cursor: pointer;
-    transition: filter 0.15s ease, box-shadow 0.15s ease;
   }
-  .btn:hover { filter: brightness(1.07); box-shadow: 0 4px 14px rgba(28, 79, 138, 0.35); }
-  .btn:focus-visible { outline: 3px solid #163d6b; outline-offset: 2px; }
-  .btn.alt { background: var(--paper); color: var(--ink); border: 1px solid var(--line); box-shadow: none; }
   .btn.alt:hover { filter: brightness(0.98); box-shadow: 0 4px 14px rgba(29, 43, 54, 0.12); }
   .btn .label { font-weight: 400; color: rgba(255,255,255,0.88); }
   .btn.alt .label { color: var(--muted); }
+  .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
   .contact-note { margin-top: 14px; color: var(--muted); font-size: 14px; }
   footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 44px; }
   @media (max-width: 520px) {
-    h1 { font-size: 24px; }
+    header h1 { font-size: 24px; }
     .card { padding: 20px 18px; }
   }
 </style>
